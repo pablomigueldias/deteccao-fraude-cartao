@@ -63,6 +63,10 @@ O limiar escolhido tem F1 menor que o de 0,5, mas custa menos, porque o F1 não 
 
 A `V14` é a variável que mais pesa, seguida da `V4` e da `V12`. Abri três casos: uma fraude pega, uma que passou e um alarme falso. Nos dois erros, a compra se parecia com a do outro grupo. A fraude mais cara que passou, de 1.096,99, tinha valores típicos de compra honesta.
 
+![Variáveis que mais pesam no modelo](imagens/shap_geral.png)
+
+*Cada ponto é uma compra do teste. À direita, a variável empurrou para fraude; à esquerda, para honesta. A cor mostra se o valor da variável é alto (vermelho) ou baixo (azul).*
+
 ## Limitações
 
 - São só dois dias de dados e 107 fraudes no teste. A vantagem do limiar escolhido sobre o de 0,5 veio de apenas 3 fraudes.
